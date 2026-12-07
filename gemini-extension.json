@@ -1,7 +1,7 @@
 {
   "name": "mbooking",
-  "version": "1.0.0",
-  "description": "Find beauty and wellness stores in Taiwan with mBooking: hair, nails, lashes, aesthetics, massage, gyms and yoga. https://mbooking.tw",
+  "version": "1.0.1",
+  "description": "mBooking by metabiz — Find and contact beauty and wellness stores in Taiwan.",
   "mcpServers": {
     "mbooking": {
       "httpUrl": "https://mbooking.tw/mcp"
