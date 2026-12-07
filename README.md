@@ -2,6 +2,8 @@
 
 Find beauty and wellness stores in Taiwan from Gemini CLI with [mBooking](https://mbooking.tw), the store directory by metabiz Co., Ltd. 用益網路科技股份有限公司.
 
+**[Browse stores on mBooking](https://mbooking.tw/beauty/?utm_source=github&utm_medium=referral&utm_campaign=mbooking_gemini_cli&utm_content=store_directory)** · [Visit metabiz](https://metabiz.ai/?utm_source=github&utm_medium=referral&utm_campaign=mbooking_gemini_cli&utm_content=company_website)
+
 This repository contains public client configuration only. The hosted MCP service and store directory are operated by metabiz.
 
 **繁體中文：**在 Gemini CLI 用對話查詢台灣的美髮、美甲、美睫、醫美、按摩、健身房與瑜伽店家，取得電話、LINE 和店家原本的預約連結。
